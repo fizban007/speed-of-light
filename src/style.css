@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+#view { display: block; width: 100vw; height: 100vh; }
+
+#loading { position: fixed; inset: 0; display: grid; place-content: center; color: #ccc; font: 16px system-ui, sans-serif; }
+
+#hud { position: fixed; inset: 0; pointer-events: none; color: #fff; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; }
+#hud[hidden], #hud [hidden] { display: none; }
+#hud .readout, #hud .toggles, #hud .help { position: absolute; margin: 0; padding: 10px 12px; background: rgb(0 0 0 / 0.55); border-radius: 6px; }
+#hud .readout { left: 16px; bottom: 16px; font: inherit; }
+#hud .toggles { left: 16px; top: 16px; display: flex; gap: 12px; flex-wrap: wrap; }
+#hud .off { opacity: 0.45; text-decoration: line-through; }
+#hud .help { right: 16px; bottom: 16px; display: grid; grid-template-columns: auto auto; gap: 0 14px; }
+#hud dt { text-align: right; font-weight: 700; }
+#hud dd { margin: 0; }
+#hud .crosshair { position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: #fff; mix-blend-mode: difference; }
