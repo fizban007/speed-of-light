@@ -2,7 +2,7 @@
 
 A first-person walk through a town where light travels at 10 m/s. Built with three.js.
 
-**[Play it in the browser](https://fizban007.github.io/speed-of-light/)** (needs a mouse, a keyboard and a reasonably recent GPU; downloads about 12 MB).
+**[Play it in the browser](https://www.pulsarmagnetosphere.com/speed-of-light/)** (needs a mouse, a keyboard and a reasonably recent GPU; downloads about 12 MB).
 
 To run it locally:
 
@@ -43,6 +43,8 @@ Click to capture the mouse, `WASD` to thrust, `Shift` to thrust harder, `C` to c
 | `npm run bench` | GPU time per frame for four demanding views. |
 | `npm run shot -- name='z=100&beta=0.8'` | Saves `shots/name.png`. The same parameters work in the browser's address bar; see `applyUrl` in `src/main.ts`. |
 
-## Credits
+## Licence and credits
+
+The code is under the [MIT licence](LICENSE).
 
 The detail maps are derived from CC0 photoscans by [ambientCG](https://ambientcg.com): Plaster001, Bricks085, Tiles143, Asphalt031, PavingStones070, PavingStones128, PavingStones147, RoofingTiles012A, Bark014, Grass004, Concrete034 and LeafSet024. All models are generated in code.
