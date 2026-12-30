@@ -2,6 +2,8 @@
 
 Conventions: velocities are in units of c, events are `(x, y, z, ct)` in metres, and the *world frame* is the rest frame of the town. Only kinematics uses the slow c. Photon energies keep their real values, so colours and blackbody spectra are the familiar ones.
 
+This is standard special relativity. For the papers and programs that did it first, see [related work](related-work.md).
+
 ## Geometry
 
 For each vertex, the shader:

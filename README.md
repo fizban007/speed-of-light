@@ -33,6 +33,7 @@ Click to capture the mouse, `WASD` to thrust, `Shift` to thrust harder, `C` to c
 | `src/ui` | Controls and HUD. |
 | `public/textures` | Photoscanned detail maps, made by `scripts/pack-textures.py`. |
 | `docs/physics.md` | The equations, the approximations, and what is still missing. |
+| `docs/related-work.md` | Earlier papers and games, what they cover, and what is different here. |
 
 ## Checks
 
